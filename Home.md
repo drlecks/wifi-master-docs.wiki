@@ -14,6 +14,5 @@ Welcome to the **WiFi Master** documentation. This page provides an in-depth exp
     - [Captive Portal Detection](./Analysis-Steps/Captive-Portal-Detection.md)
     - [ARP Spoofing Detection (IPv4) / NDP Spoofing Detection (IPv6)](./Analysis-Steps/ARP-Spoofing-Detection.md) 
     - [Latency and Risk Evaluation](./Analysis-Steps/Latency-and-Risk-Evaluation.md)
-    - [Device Discovery & UPnP](./Analysis-Steps/Device-Discovery-UPnP.md)
 
 ---
