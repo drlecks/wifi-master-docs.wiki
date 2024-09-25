@@ -8,6 +8,7 @@ Welcome to the **WiFi Master** documentation. This page provides an in-depth exp
 - **Analysis Steps**:
     - [Wi-Fi Network Information](./Analysis-Steps/WiFi-Network-Information.md)
     - [Connected Devices](./Analysis-Steps/Connected-devices.md)
+    - [Spy Devices](./Analysis-Steps/Spy-Devices.md)
     - [Rogue DHCP Server Detection](./Analysis-Steps/Rogue-DHCP-Server-Detection.md)
     - [Uncommon Protocol Detection](./Analysis-Steps/Uncommon-Protocol-Detection.md)
     - [Captive Portal Detection](./Analysis-Steps/Captive-Portal-Detection.md)
