@@ -17,4 +17,4 @@ Welcome to the **WiFi Master** documentation. This page provides an in-depth exp
 
 ---
 
-- [Privacy Policy](./privacy.md)
+- [Privacy Policy](./Privacy-Policy.md)
