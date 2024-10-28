@@ -16,3 +16,5 @@ Welcome to the **WiFi Master** documentation. This page provides an in-depth exp
     - [Latency and Risk Evaluation](./Analysis-Steps/Latency-and-Risk-Evaluation.md)
 
 ---
+
+- [Privacy Policy](./privacy.md)
