@@ -1,5 +1,7 @@
 # WiFi Master Documentation
 
+[WiFi Master on Google Play Store](https://play.google.com/store/apps/details?id=com.powdercode.wifimaster)
+
 Welcome to the **WiFi Master** documentation. This page provides an in-depth explanation of the app’s features, analysis steps, and how it helps secure your Wi-Fi connections.
 
 ## App Description
