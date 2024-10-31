@@ -20,6 +20,11 @@ Meet **WiFi Master**, your trusted companion for secure and private network expl
 
 Your online security matters—**WiFi Master** helps you take control of it, whether you're home, away, or on the go.
 
+---
+
+### IMPORTANT NOTICE! 
+
+Currently, this app has many "premium features" open to everyone free of charge. This may change in the future, enjoy while it lasts!
 
 ---
 
