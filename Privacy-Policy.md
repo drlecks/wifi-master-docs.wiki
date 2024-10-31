@@ -39,4 +39,4 @@ We may update our Privacy Policy from time to time. Any changes will be posted o
 
 ### 7. **Contact Us**
 
-If you have any questions or concerns regarding this Privacy Policy, please contact us at **[Your Support Email]**.
+If you have any questions or concerns regarding this Privacy Policy, please open an Issue or contact us at **contacte@powdercode.com**.
