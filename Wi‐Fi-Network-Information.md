@@ -7,12 +7,13 @@ The **Wi-Fi Network Information** step provides essential details about the curr
 This step retrieves and displays the following network information:
 
 - **SSID (Service Set Identifier)**: The name of the Wi-Fi network.
-- **BSSID (Basic Service Set Identifier)**: The unique identifier for the access point (typically its MAC address).
-- **Frequency (MHz)**: The operating frequency of the Wi-Fi network (e.g., 2.4 GHz, 5 GHz).
+- **BSSID (Basic Service Set Identifier)**: The unique identifier for the access point (typically its MAC address). 
 - **Signal Strength (RSSI)**: The received signal strength indicator, which reflects the quality of the connection.
 - **Security Type**: Identifies the security protocol being used (e.g., WPA2, WPA3, Open).
 - **IP Address**: The IP address assigned to your device by the router.
 - **Gateway IP**: The IP address of the router (gateway) that your device is connected to.
+- **Public IP**: The public IP address of this network.
+- **Channel Info**: Basic information about the network's channel: Frequency (e.g., 2.4 GHz, 5 GHz), number, congestion...
 
 ## Why It’s Important
 
