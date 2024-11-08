@@ -37,6 +37,9 @@ We take the security of your data seriously. The data analyzed by **WiFi Master*
 
 We may update our Privacy Policy from time to time. Any changes will be posted on this page, and we recommend checking back regularly.
 
-### 7. **Contact Us**
+### 7. **Authorised use**
+Network analysis may be restricted or illegal in certain countries or regions. The user is solely responsible for ensuring that they have the necessary permissions or ownership to analyse any network and for complying with applicable laws. The developer holds no liability or responsibility for unauthorised use of this application.
+
+### 8. **Contact Us**
 
 If you have any questions or concerns regarding this Privacy Policy, please open an Issue or contact us at **contacte@powdercode.com**.
